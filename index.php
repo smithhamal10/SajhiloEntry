@@ -1,0 +1,28 @@
+<?php
+require_once __DIR__ . '/app/bootstrap.php';
+$u = user();
+?>
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#102a25"><meta name="description" content="SajhiloEntry turns commercial invoice PDFs into structured ASYCUDA XML declarations.">
+<title>SajhiloEntry — PDF to ASYCUDA XML</title><link rel="stylesheet" href="assets/style.css">
+</head><body class="landing">
+<nav class="nav"><a class="brand" href="index.php"><span class="brand-mark">S</span>SajhiloEntry</a><div class="nav-right"><a class="nav-link" href="#workflow">How it works</a><?php if($u):?><a class="nav-link" href="dashboard.php">Workspace</a><?php else:?><a class="nav-link" href="login.php">Log in</a><a class="btn small" href="register.php">Create account <span>↗</span></a><?php endif?></div></nav>
+<main>
+<section class="hero-shell"><div class="hero-copy"><div class="eyebrow"><span class="live-dot"></span> SMART INVOICE WORKFLOW</div>
+<h1>From invoice PDF<br>to <em>ASYCUDA XML.</em></h1>
+<p class="hero-lead">A cleaner way to prepare your customs declaration data. Upload a commercial invoice and generate XML using your ASYCUDA sample structure.</p>
+<div class="hero-actions"><a class="btn" href="<?= $u ? 'dashboard.php' : 'register.php' ?>">Start converting <span>→</span></a><a class="text-action" href="#workflow">Explore the workflow <span>↓</span></a></div>
+<div class="hero-proof"><div class="proof-avatars"><i>SE</i><i>XML</i><i>PDF</i></div><span>Built for focused document workflows</span></div>
+</div><div class="hero-visual"><div class="photo-frame"><img src="https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?auto=format&fit=crop&w=1100&q=85" alt="Organized business paperwork and financial documents"><div class="photo-shade"></div><div class="floating-card card-top"><span class="file-chip">PDF</span><div><b>Commercial invoice</b><small>Upload your source document</small></div><span class="status-dot"></span></div><div class="floating-card card-bottom"><span class="xml-chip">{ }</span><div><b>ASYCUDA XML</b><small>Structured declaration output</small></div><span class="arrow-round">↗</span></div></div><div class="visual-caption"><span>01 — DOCUMENT IN</span><span>02 — DECLARATION OUT</span></div></div>
+<div class="hero-glow"></div></section>
+<section class="trust-strip"><div><strong>PDF</strong><span>Commercial invoice input</span></div><b>×</b><div><strong>ASYCUDA</strong><span>Sample XML hierarchy</span></div><b>→</b><div><strong>XML</strong><span>One structured output</span></div></section>
+<section class="workflow-section" id="workflow"><div class="section-intro"><div><div class="eyebrow">A SIMPLE WORKFLOW</div><h2>Less manual entry.<br><span>More clarity.</span></h2></div><p>Keep your existing account and payment workflow. Use one focused workspace to prepare your ASYCUDA XML from invoice data.</p></div>
+<div class="workflow-cards"><article class="workflow-card"><div class="step-number">01</div><div class="step-visual visual-upload"><div class="paper-icon">PDF</div><span>invoice_64.pdf</span><i>↑</i></div><h3>Upload your invoice</h3><p>Choose a text-based commercial invoice PDF from your device.</p></article><article class="workflow-card"><div class="step-number">02</div><div class="step-visual visual-map"><div class="map-node">Invoice fields</div><span>→</span><div class="map-node green-node">ASYCUDA tags</div></div><h3>Map the information</h3><p>Extract trader details, totals, and each goods line into the sample hierarchy.</p></article><article class="workflow-card"><div class="step-number">03</div><div class="step-visual visual-xml"><div>&lt;ASYCUDA&gt;</div><div class="indent">&lt;Item&gt; ... &lt;/Item&gt;</div><div>&lt;/ASYCUDA&gt;</div></div><h3>Download your XML</h3><p>Get an ASYCUDA-structured XML file, ready for review and correction.</p></article></div>
+</section>
+<section class="feature-band"><div class="feature-photo"><img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1000&q=85" alt="Team reviewing business documents at a desk"></div><div class="feature-copy"><div class="eyebrow">MADE TO STAY SIMPLE</div><h2>Your workflow,<br><span>all in one place.</span></h2><ul><li><b>01</b><div><strong>ASYCUDA format focus</strong><small>Output follows your supplied XML structure.</small></div></li><li><b>02</b><div><strong>Conversion history</strong><small>Find previous files in your personal workspace.</small></div></li><li><b>03</b><div><strong>Responsive by design</strong><small>Work comfortably across desktop, tablet and mobile.</small></div></li></ul><a class="btn" href="<?= $u ? 'dashboard.php' : 'register.php' ?>">Open your workspace <span>→</span></a></div></section>
+<section class="closing-cta"><div class="eyebrow">READY WHEN YOU ARE</div><h2>Make your next entry<br><span>a little easier.</span></h2><a class="btn light-btn" href="<?= $u ? 'dashboard.php' : 'register.php' ?>">Get started <span>↗</span></a></section>
+</main><footer class="site-footer"><a class="brand" href="index.php"><span class="brand-mark">S</span>SajhiloEntry</a><span>© <?=date('Y')?> SajhiloEntry. Built for better document workflows.</span><a href="login.php">Account login</a></footer>
+<script>
+(()=>{const els=document.querySelectorAll('.workflow-card,.feature-copy,.feature-photo,.section-intro');if(!('IntersectionObserver'in window)){els.forEach(e=>e.classList.add('is-visible'));return}const io=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('is-visible');io.unobserve(e.target)}}),{threshold:.12});els.forEach(e=>io.observe(e));})();
+</script></body></html>

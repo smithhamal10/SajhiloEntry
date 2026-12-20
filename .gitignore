@@ -1,0 +1,8 @@
+config.php
+.env
+.env.*
+*.sql
+*.log
+/vendor/
+/uploads/
+/storage/
